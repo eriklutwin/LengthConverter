@@ -1,0 +1,1 @@
+This is the content view for an iPhone app to convert between various measurements made with SwiftUI.  I was lazy so used a long switch statement instead of making something more elegant.  I doubt anyone would want to use it, but feel free.  Made for 100 Days of Swift Course.
